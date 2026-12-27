@@ -1,0 +1,1 @@
+# gbf-kamigame-dict
