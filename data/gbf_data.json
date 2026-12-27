@@ -1,5 +1,7 @@
 {
-  "updated_at": "",
-  "weapons": {},
+  "updated_at": "2026-12-27T00:00:00Z",
+  "weapons": {
+    "4490047310": { "name": "ブラフマンシミター", "need": "3本" }
+  },
   "summons": {}
 }
